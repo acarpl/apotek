@@ -1,0 +1,11 @@
+id,nama_obat,kategori,stok,harga,tanggal_kedaluwarsa
+OBAT-0001,Miconazole-3GE0R,Psikiatri,473,49937.0,2027-03-05
+OBAT-0002,Salbutamol-S9XXD,Antibiotik,306,44404.0,2028-02-24
+OBAT-0003,Metformin-LNA6Z,Dermatologi,478,150943.0,2028-06-09
+OBAT-0004,Fluoxetine-LNZRM,Gastrointestinal,281,31070.0,2027-08-08
+OBAT-0005,Miconazole-JKEM9,Antasida,356,109480.0,2028-03-27
+OBAT-0006,Verapamil-8QV9O,Psikiatri,44,148922.0,2028-03-14
+OBAT-0007,Metformin-QEHAO,Respirasi,388,94462.0,2028-08-03
+OBAT-0008,Enalapril-GHVSF,Gastrointestinal,136,50532.0,2028-05-22
+OBAT-0009,Quetiapine-GL266,Antasida,399,82493.0,2027-04-07
+OBAT-0010,Cefixime-VTWP4,Antibiotik,319,100306.0,2027-05-28
