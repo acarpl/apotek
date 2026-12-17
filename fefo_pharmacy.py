@@ -1,15 +1,3 @@
-"""
-Sistem Kelola Obat ApoteK - FEFO (First Expired First Out)
-===========================================================
-Program simulasi pencarian (sequential & binary search) dan pengurutan
-(bubble sort & selection sort) berdasarkan tanggal kedaluwarsa obat.
-
-Data disimpan dalam file CSV. Perbandingan performa algoritma
-divisualisasikan menggunakan matplotlib.
-
-Author: Opencode
-"""
-
 import csv
 import os
 import random
@@ -20,9 +8,6 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-# ============================================================
-# KONSTANTA & KONFIGURASI
-# ============================================================
 FILE_CSV_10 = "data_obat_10.csv"
 FILE_CSV_1000 = "data_obat_1000.csv"
 GRAFIK_SORTING = "grafik_sorting.png"
@@ -50,9 +35,8 @@ KATEGORI_OBAT = [
 SATUAN_HARI = 24 * 60 * 60  # detik dalam 1 hari
 
 
-# ============================================================
 # MODUL GENERATOR DATA SIMULASI
-# ============================================================
+
 def generate_random_name():
     """Membuat nama obat acak unik (mis. Parasetamol-XYZ12)."""
     base = random.choice(NAMA_OBAT)
@@ -87,9 +71,7 @@ def generate_simulation_data(n):
     return data
 
 
-# ============================================================
 # MODUL CSV
-# ============================================================
 def save_to_csv(data, filename):
     """Menyimpan list dict obat ke file CSV."""
     if not data:
@@ -118,9 +100,7 @@ def load_from_csv(filename):
     return data
 
 
-# ============================================================
 # MODUL SORTING (PENGURUTAN)
-# ============================================================
 def bubble_sort(data, key="tanggal_kedaluwarsa"):
     """
     Bubble Sort: mengurutkan data obat berdasarkan key (default tanggal
@@ -158,9 +138,7 @@ def selection_sort(data, key="tanggal_kedaluwarsa"):
     return arr
 
 
-# ============================================================
 # MODUL SEARCHING (PEMBURUAN)
-# ============================================================
 def sequential_search(data, target, key="nama_obat"):
     """
     Sequential Search: mencari target pada field key di data (urutan apa pun).
@@ -209,9 +187,7 @@ def binary_search(data, target, key="nama_obat"):
     return hasil
 
 
-# ============================================================
 # MODUL BENCHMARK (PERBANDINGAN PERFORMA)
-# ============================================================
 def benchmark_sorting(data, runs=5):
     """
     Mengukur waktu rata-rata bubble sort vs selection sort.
@@ -401,9 +377,7 @@ def _plot_searching_chart(search_nama_results, search_tgl_results):
     plt.close(fig)
 
 
-# ============================================================
 # MODUL TAMPILAN DATA
-# ============================================================
 def display_data(data, limit=50, title="DATA OBAT"):
     """Menampilkan data obat dalam format tabel."""
     print("\n" + "=" * 100)
@@ -447,9 +421,7 @@ def display_search_results(data, indices, key, target):
               f"{rec['harga']:>12,.0f} {rec['tanggal_kedaluwarsa']:<14}")
 
 
-# ============================================================
 # MENU INTERAKTIF
-# ============================================================
 def print_menu():
     """Menampilkan menu utama."""
     print("\n" + "=" * 50)
@@ -659,9 +631,7 @@ def menu_benchmark():
     run_full_benchmark(data_10, data_1000, runs=runs)
 
 
-# ============================================================
 # FUNGSI UTAMA
-# ============================================================
 def main():
     """Fungsi utama dengan menu interaktif."""
     data = []  # data aktif di memori
